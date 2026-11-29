@@ -94,7 +94,7 @@
     "@thai-qr-payment/payload": "workspace:^",
     "@thai-qr-payment/qr": "workspace:^",
     "@thai-qr-payment/render": "workspace:^",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
