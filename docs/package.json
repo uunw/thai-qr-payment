@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",
-    "@astrojs/react": "^7.1.9",
+    "@astrojs/react": "^7.1.10",
     "@astrojs/starlight": "^0.43.2",
     "@thai-qr-payment/react": "workspace:*",
     "astro": "^7.4.14",
