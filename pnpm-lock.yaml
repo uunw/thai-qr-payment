@@ -115,8 +115,8 @@ importers:
         specifier: ^5.3.0
         version: 5.3.0
       '@fontsource/noto-sans-thai-looped':
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^5.3.1
+        version: 5.3.1
       '@types/react':
         specifier: ^19.3.3
         version: 19.3.3
@@ -1198,8 +1198,8 @@ packages:
   '@fontsource/jetbrains-mono@5.3.0':
     resolution: {integrity: sha512-fqDfB5I9f1p1TV486aUgB9t8zP84P0O1FtQR5Ol9vjwPy+S+EIGlVYm1cvj2W5shcZMTg2nZFdVMoH5wFu8a1A==}
 
-  '@fontsource/noto-sans-thai-looped@5.3.0':
-    resolution: {integrity: sha512-10a1WIfSNARWUlkiHC709gUF92WyduKdspctM352s3WLt7EXVlf7HwQycjpQ3j17AfCZG/upu4mUtGADF+ppaw==}
+  '@fontsource/noto-sans-thai-looped@5.3.1':
+    resolution: {integrity: sha512-xdisK+Pll8wLFZi7QYgOlDcmwaTso+Y80GclMlgNy3uP/ifNJiBanvE5EhBkvwYmvoaEwhRkEVolzL/ZS0tjdw==}
 
   '@gerrit0/mini-shiki@3.23.0':
     resolution: {integrity: sha512-bEMORlG0cqdjVyCEuU0cDQbORWX+kYCeo0kV1lbxF5bt4r7SID2l9bqsxJEM0zndaxpOUT7riCyIVEuqq/Ynxg==}
@@ -5478,7 +5478,7 @@ snapshots:
 
   '@fontsource/jetbrains-mono@5.3.0': {}
 
-  '@fontsource/noto-sans-thai-looped@5.3.0': {}
+  '@fontsource/noto-sans-thai-looped@5.3.1': {}
 
   '@gerrit0/mini-shiki@3.23.0':
     dependencies:
