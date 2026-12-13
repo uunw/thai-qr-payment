@@ -16,7 +16,7 @@
     "@astrojs/react": "^7.1.10",
     "@astrojs/starlight": "^0.43.2",
     "@thai-qr-payment/react": "workspace:*",
-    "astro": "^7.4.14",
+    "astro": "^7.5.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "sharp": "^0.35.6",
