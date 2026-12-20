@@ -109,8 +109,8 @@ importers:
         specifier: ^7.4.0
         version: 7.4.0
       '@fontsource/inter':
-        specifier: ^5.3.1
-        version: 5.3.1
+        specifier: ^5.3.2
+        version: 5.3.2
       '@fontsource/jetbrains-mono':
         specifier: ^5.3.1
         version: 5.3.1
@@ -1266,8 +1266,8 @@ packages:
   '@expressive-code/plugin-text-markers@0.44.4':
     resolution: {integrity: sha512-cfjqsNh4oYikxFeylXKhZ0BxvrwIIztu+g5JFFObYMO3YTmHwv66DrHCh91wTgTGz0q4+Tj/iTIYkngqCpX0Cg==}
 
-  '@fontsource/inter@5.3.1':
-    resolution: {integrity: sha512-RaUCOltVCcHt10SO6RK5+93r+TfQkvgqZNetztdxEfEwb/+nLNGrDryDKg3giaDv5w5b9jL3WGFh4PIBUHhRHw==}
+  '@fontsource/inter@5.3.2':
+    resolution: {integrity: sha512-I+pXQo1WKffhFiryhbijhnUhoTYAy5WXaAXrRWe7VzMFEKUyQEnSrbNB3IogsYpw1rD0RUNm5SzrV5CCuBMQ7w==}
 
   '@fontsource/jetbrains-mono@5.3.1':
     resolution: {integrity: sha512-3OfoLKmS/+uhTMWUhJRlrzkw/1L0fFQ76nMa6KEa4XooF2vI1h8kFIf2G7LOt9GMiYnXWHBfFKwDjrpjqy/5bQ==}
@@ -5627,7 +5627,7 @@ snapshots:
     dependencies:
       '@expressive-code/core': 0.44.4
 
-  '@fontsource/inter@5.3.1': {}
+  '@fontsource/inter@5.3.2': {}
 
   '@fontsource/jetbrains-mono@5.3.1': {}
 
