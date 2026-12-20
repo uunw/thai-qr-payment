@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@astrojs/markdown-remark": "^7.4.0",
-    "@fontsource/inter": "^5.3.1",
+    "@fontsource/inter": "^5.3.2",
     "@fontsource/jetbrains-mono": "^5.3.1",
     "@fontsource/noto-sans-thai-looped": "^5.3.1",
     "@types/react": "^19.3.3",
